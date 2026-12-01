@@ -1,0 +1,4 @@
+agent-framework --pre
+python-dotenv
+requests
+pydantic
